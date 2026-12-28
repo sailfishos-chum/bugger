@@ -57,6 +57,7 @@ ApplicationWindow {
     readonly property url pmInfoFile:  config.sources.pm
     readonly property url ssuInfoFile: config.sources.ssu
     readonly property url aasbtInfoFile: config.sources.aasbt
+    readonly property url harpoonappInfoFile: config.sources.harpoonapp
 
     BugInfo { id: bugInfo }
 
@@ -88,7 +89,8 @@ ApplicationWindow {
                     "openrepos":    false,
                     "patchmanager": false,
                     "chum":         false,
-                    "aasbt":        false
+                    "aasbt":        false,
+                    "harpoonapp":   false
                 }
                 if (what == "aasbt") {
                     if (r.status == 200) {
@@ -97,6 +99,15 @@ ApplicationWindow {
                     } else {
                         console.debug("AAS Bluetooth bridge:", r.status)
                         mods.aasbt = false
+                    }
+                }
+                if (what == "harpoonapp") {
+                    if (r.status == 200) {
+                        mods.harpoonapp = true
+                        console.info("Harpoon app detected!")
+                    } else {
+                        console.debug("Harpoon app:", r.status)
+                        mods.harpoonapp = false
                     }
                 }
                 r.response.split("\n").forEach(
@@ -144,6 +155,7 @@ ApplicationWindow {
                 if (mods.patchmanager === true) bugInfo.setMod("patchmanager");
                 if (mods.chum === true)         bugInfo.setMod("chum");
                 if (mods.aasbt === true)        bugInfo.setMod("aasbt");
+                if (mods.harpoonapp === true)   bugInfo.setMod("harpoonapp");
 
             }
         }
@@ -171,6 +183,7 @@ ApplicationWindow {
         getInfo(pmInfoFile, "pm");
         getInfo(ssuInfoFile, "ssu");
         getInfo(aasbtInfoFile, "aasbt");
+        getInfo(harpoonappInfoFile, "harpoonapp");
         getInfo("", "ssu2");
     }
 

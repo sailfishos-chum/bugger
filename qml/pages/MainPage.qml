@@ -453,6 +453,8 @@ Page {
                              description: qsTr("automatically detected") }
                 TextSwitch { id: chsw; checked: bugInfo.mods.chum;         text: "Chum"     ;    automaticCheck: false; highlighted: false;
                              description: qsTr("automatically detected") }
+                TextSwitch { id: hpasw; checked: bugInfo.mods.harpoonapp;  text: "Harpoon"  ;    automaticCheck: false; highlighted: false;
+                             description: qsTr("automatically detected") }
                 TextSwitch { id: othersw; checked: false; text: qsTr("Other (please specify)") }
                 TextArea { id: text_mod_other; enabled: othersw.checked
                     width: parent.width; height: Math.max(implicitHeight, Theme.itemSizeLarge);
@@ -557,9 +559,10 @@ Page {
             + "\n\n"
             + "MODIFICATIONS:\n"
             + "==========\n\n"
-            + " - Patchmanager: " + (pmsw.checked?"yes":"no") + "\n"
-            + " - OpenRepos: "    + (orsw.checked?"yes":"no") + "  \n"
-            + " - Chum: "         + (chsw.checked?"yes":"no") + "  \n"
+            + " - Patchmanager: " + (pmsw.checked?"yes":"no")  + "\n"
+            + " - OpenRepos: "    + (orsw.checked?"yes":"no")  + "  \n"
+            + " - Chum: "         + (chsw.checked?"yes":"no")  + "  \n"
+            + " - Harpoon: "      + (hpasw.checked?"yes":"no") + "  \n"
             + " - Other: "        + ((othersw.checked)
                 ? "yes: " + text_mod_other.text + "  \n"
                 : "none specified \n")

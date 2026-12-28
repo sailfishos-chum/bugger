@@ -5,7 +5,8 @@ var config = {
         "hw":  'file:///etc/hw-release',
         "ssu": 'file:///etc/ssu/ssu.ini',
         "pm":  'file:///etc/patchmanager2.conf',
-        "aasbt":  'file:///usr/lib/systemd/system/appsupport-bridge-bt.service',
+        "aasbt":   'file:///usr/lib/systemd/system/appsupport-bridge-bt.service',
+        "harpoonapp": 'file:///usr/share/dbus-1/services/io.github.juhanilehtimaeki.harpoon.service',
         "useruid": 100000
     },
     "submit": {
