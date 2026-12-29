@@ -247,20 +247,20 @@ Reporting bugs in this way should improve Jolla&apos;s ability to pick them up a
     <message>
         <location filename="../qml/pages/MainPage.qml" line="173"/>
         <location filename="../qml/pages/MainPage.qml" line="315"/>
-        <location filename="../qml/pages/MainPage.qml" line="490"/>
+        <location filename="../qml/pages/MainPage.qml" line="496"/>
         <source>Title</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="179"/>
         <location filename="../qml/pages/MainPage.qml" line="326"/>
-        <location filename="../qml/pages/MainPage.qml" line="491"/>
+        <location filename="../qml/pages/MainPage.qml" line="497"/>
         <source>Description</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="185"/>
-        <location filename="../qml/pages/MainPage.qml" line="492"/>
+        <location filename="../qml/pages/MainPage.qml" line="498"/>
         <source>Steps</source>
         <translation type="unfinished"></translation>
     </message>
@@ -421,9 +421,10 @@ Reporting bugs in this way should improve Jolla&apos;s ability to pick them up a
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="448"/>
-        <location filename="../qml/pages/MainPage.qml" line="451"/>
-        <location filename="../qml/pages/MainPage.qml" line="453"/>
-        <location filename="../qml/pages/MainPage.qml" line="455"/>
+        <location filename="../qml/pages/MainPage.qml" line="454"/>
+        <location filename="../qml/pages/MainPage.qml" line="456"/>
+        <location filename="../qml/pages/MainPage.qml" line="458"/>
+        <location filename="../qml/pages/MainPage.qml" line="460"/>
         <source>automatically detected</source>
         <translation type="unfinished"></translation>
     </message>
@@ -433,53 +434,53 @@ Reporting bugs in this way should improve Jolla&apos;s ability to pick them up a
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/MainPage.qml" line="456"/>
+        <location filename="../qml/pages/MainPage.qml" line="462"/>
         <source>Other (please specify)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/MainPage.qml" line="459"/>
+        <location filename="../qml/pages/MainPage.qml" line="465"/>
         <source>e.g. WayDroid and GApps installed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/MainPage.qml" line="460"/>
+        <location filename="../qml/pages/MainPage.qml" line="466"/>
         <source>custom changes, installed packages etc.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/MainPage.qml" line="471"/>
+        <location filename="../qml/pages/MainPage.qml" line="477"/>
         <source>Your device is currently registered as a CBeta device.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/MainPage.qml" line="472"/>
+        <location filename="../qml/pages/MainPage.qml" line="478"/>
         <source>Submissions will go to the CBeta forum per default.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/MainPage.qml" line="479"/>
+        <location filename="../qml/pages/MainPage.qml" line="485"/>
         <source>About</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/MainPage.qml" line="480"/>
+        <location filename="../qml/pages/MainPage.qml" line="486"/>
         <source>Help</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/MainPage.qml" line="481"/>
+        <location filename="../qml/pages/MainPage.qml" line="487"/>
         <source>Reset all to default</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/MainPage.qml" line="481"/>
+        <location filename="../qml/pages/MainPage.qml" line="487"/>
         <source>Cleared.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="167"/>
-        <location filename="../qml/pages/MainPage.qml" line="489"/>
+        <location filename="../qml/pages/MainPage.qml" line="495"/>
         <source>Please fill in the required fields</source>
         <translation type="unfinished"></translation>
     </message>
@@ -520,49 +521,49 @@ Reporting bugs in this way should improve Jolla&apos;s ability to pick them up a
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/MainPage.qml" line="483"/>
+        <location filename="../qml/pages/MainPage.qml" line="489"/>
         <source>To submit, scroll to the bottom</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/MainPage.qml" line="488"/>
+        <location filename="../qml/pages/MainPage.qml" line="494"/>
         <source>Bug quality is: %1 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/MainPage.qml" line="489"/>
+        <location filename="../qml/pages/MainPage.qml" line="495"/>
         <source>(marked with an asterisk (*))!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/MainPage.qml" line="490"/>
-        <location filename="../qml/pages/MainPage.qml" line="491"/>
-        <location filename="../qml/pages/MainPage.qml" line="492"/>
+        <location filename="../qml/pages/MainPage.qml" line="496"/>
+        <location filename="../qml/pages/MainPage.qml" line="497"/>
+        <location filename="../qml/pages/MainPage.qml" line="498"/>
         <source>%1 field is incomplete</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/MainPage.qml" line="493"/>
+        <location filename="../qml/pages/MainPage.qml" line="499"/>
         <source>Copy Report text to Clipboard</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/MainPage.qml" line="497"/>
+        <location filename="../qml/pages/MainPage.qml" line="503"/>
         <source>Copied Report text to Clipboard.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/MainPage.qml" line="500"/>
+        <location filename="../qml/pages/MainPage.qml" line="506"/>
         <source>Post Bug Report</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/MainPage.qml" line="500"/>
+        <location filename="../qml/pages/MainPage.qml" line="506"/>
         <source>Post CBeta Bug Report</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/MainPage.qml" line="691"/>
+        <location filename="../qml/pages/MainPage.qml" line="698"/>
         <source>Restored bug report contents from saved state.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -640,7 +641,7 @@ We recommend having a browser window open and logged into the Sailfish OS Forum 
 <context>
     <name>harbour-bugger</name>
     <message>
-        <location filename="../qml/harbour-bugger.qml" line="209"/>
+        <location filename="../qml/harbour-bugger.qml" line="226"/>
         <source>DBus service %1 ready</source>
         <translation type="unfinished"></translation>
     </message>
