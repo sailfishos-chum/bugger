@@ -12,9 +12,8 @@ Name:       harbour-bugger
 # << macros
 
 Summary:    Bug reporting helper
-Version:    0.9.19
+Version:    0.9.20
 Release:    0
-Group:      Applications
 License:    ASL 2.0
 BuildArch:  noarch
 URL:        https://github.com/sailfishos-chum/bugger
