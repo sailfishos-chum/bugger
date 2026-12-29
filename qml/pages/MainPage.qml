@@ -463,7 +463,7 @@ Page {
             Label { id: cbetaLabel
                 width: parent.width
                 horizontalAlignment: Text.AlignHCenter
-                visible: bugInfo && bugInfo.ssu && (bugInfo.ssu.domain == 'cbeta')
+                visible: !!bugInfo && !!bugInfo.ssu && (bugInfo.ssu.domain == 'cbeta')
                 color: Theme.primaryColor
                 font.bold: true
                 font.pixelSize: Theme.fontSizeSmall
